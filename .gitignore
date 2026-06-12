@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Lingkungan Virtual
+venv/
+env/
+ENV/
+
+# OS generated files
+.DS_Store
+Thumbs.db
